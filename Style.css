@@ -1,0 +1,32 @@
+*{
+    margin: 0 ;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    padding: 20px;
+    line-height: 1.5rem;
+
+    
+}
+header{
+    padding-bottom: 20px;
+}
+
+header,footer{
+    background-color: darkgoldenrod;
+}
+
+header H2{
+    color: blueviolet;
+}
+ 
+#hero{
+    color: cornflowerblue;
+}
+
+.hd-ft{
+    
+}
